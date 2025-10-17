@@ -1,0 +1,6 @@
+Name,Email,Age,Role,Department,Location
+Alice Johnson,alice.j@example.com,28,Engineer,Engineering,New York
+Bob Williams,bob.w@example.com,35,Manager,Marketing,London
+Charlie Brown,charlie.b@example.com,22,Intern,HR,Paris
+Diana Prince,diana.p@example.com,40,CEO,Executive,New York
+Eve Adams,eve.a@example.com,30,Developer,Engineering,London
